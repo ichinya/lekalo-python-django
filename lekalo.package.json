@@ -1,0 +1,8 @@
+{
+  "schema": "lekalo/package/v1",
+  "id": "lekalo-python-django",
+  "version": "0.1.0",
+  "kind": "runtime",
+  "command": ["python3", "runtime/urlconf.py"],
+  "files": ["runtime/urlconf.py"]
+}
